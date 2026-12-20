@@ -1,0 +1,19 @@
+# Agent instructions
+
+## Project documentation
+- Start with [docs/README.md](docs/README.md) and the linked project guides.
+- Treat documentation as part of implementation. Keep it accurate in the same
+  change whenever behavior, interfaces, architecture, configuration, or
+  developer workflows change.
+- Never commit signing keys, credentials, or machine-specific `local.properties`.
+
+## Soft documentation sync
+For every change, check which documented behavior or workflow it affects.
+Update the relevant page in the same change when it would otherwise become
+incomplete or misleading. A behavior-neutral refactor needs no docs edit if
+the docs remain correct; state why in the completion summary. Prefer linking
+to canonical API docs and source files over duplicating them. Do not invent
+unverified behavior.
+
+Before finishing, report tests/verification and the documentation paths changed
+(or why no update was required).
